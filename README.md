@@ -6,3 +6,4 @@ Three FreeRTOS tasks on an ESP32 (Wokwi simulation): red LED on GPIO 18 (250 ms)
 Open an ESP32 project in Wokwi, add `sketch.ino` and `diagram.json`, then press Play.
 
 See `report.pdf` for details.
+Wokwi simulation:  https://wokwi.com/projects/483393452111714305
